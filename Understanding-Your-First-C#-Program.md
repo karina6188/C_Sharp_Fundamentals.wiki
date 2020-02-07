@@ -17,7 +17,7 @@ The two major components of .NET Framework are the **Common Language Runtime** a
 * The **Common Language Runtime** (CLR) is the execution engine that _handles running application_s. It provides services like thread management, garbage collection, type-safety, exception handling, and more.  
 * The **Class Library** provides a set of APIs and types for _common functionality_. It provides types for strings, dates, numbers, etc. The Class Library includes APIs for reading and writing files, connecting to databases, drawing, and more.
 
-**Terminology:**
+**Terminology**
 * Code Block - A series of statements surrounded by curly braces form a block of code. Usually these codes are related to each other. Each code block is viewed as a scope, and a local variable inside this block is only available to the codes that are inside the block.
 * { } Curly Brackets - A statement block is enclosed in { } brackets and can contain nested blocks.
 * Library - A class library defines types and methods that are called by an application. These are pre-built functionality that a software developer can use directly in their applications by simply calling the methods.
