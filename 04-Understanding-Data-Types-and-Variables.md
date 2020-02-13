@@ -2,7 +2,7 @@ C# is a **type-safe** programming language. That means each type of data can onl
 
 The benefit of writing type-safe codes is to prevent or discourage type errors, which us caused by a discrepancy between differing data types for the program's constants, variables, and methods.  
 
-**Data Type**  
+## **Data Type**  
 Therefore, in C#, everything needs to be specified a **data type**, such as a string or an int.  
 Here are some most popular data types in C#:  
 * string - stores a sequence of characters, surrounded by double quotes.  
@@ -16,7 +16,9 @@ Ex. char _letter_ = 'A';
 * bool - a boolean data type is declared with the bool keyword and can only take the values true or false.  
 Ex. bool _testPassed_ = true;
 
-**Variable Naming Convention**  
+***
+
+## **Naming Convention**  
 In the industry, there are some naming conventions people follow to name each object in C#.  
 * Variables - camelCase  
 Ex. string **firstName** = "Alex";
@@ -33,9 +35,52 @@ Ex. string **firstName** = "Alex";
           Console.WriteLine("Hello! " + userName);
       }
 
+***
+## **C# Operators**  
+There are many C# operators that are already built-in to support us when we write codes. Here are some of the most common ones you see in C#:  
+
+* Arithmetic Operators
+
+* Boolean Logical Operators
+
+* Conditional Logical Operators
+
+* Ternary Conditional Operators
+
+* Equality Operators
+
+* Comparison Operators
+
+* Null-Coalescing Operators
+
+***
+
+## **Concatenation**  
+Concatenation is the process of appending one string to the end of another string. There are several ways you can do this. The most straight-forward way is to use the **+ operator**.  
+
+For example:  
+
+      string firstName = "Lucy";
+      string lastName = "Smith";
+      Console.WriteLine("Hello " + firstName + " " + lastName + "!");
+
+However, if you have multiple variables and strings that you want to concatenate together, this may not be the most efficient way.
+
+**String Interpolation**  
+String interpolation use a special character $ to concatenate strings together. Use the above example to demonstrate, here is what it looks like when you use string interpolation to concatenate strings:
+
+      string firstName = "Lucy";
+      string lastName = "Smith";
+      Console.WriteLine($"Hello {firstName} {lastName}!");
+
+It adds a $ sign before the double quotation marks of the string, and use { } to quote the variables. This is a more efficient and easier way to read when you have numerous strings to concatenate together.
+
+***
+
 **Resources**  
 https://stackoverflow.com/questions/260626/what-is-type-safe  
 https://en.wikipedia.org/wiki/Type_safety  
 https://www.tutorialsteacher.com/csharp/csharp-data-types  
 https://www.w3schools.com/cs/cs_data_types.asp  
 https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md  
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/  
