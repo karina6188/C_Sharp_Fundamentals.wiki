@@ -56,7 +56,7 @@ There are many C# operators that are already built-in to support us when we writ
 ***
 
 ## **Concatenation**  
-Concatenation is the process of appending one string to the end of another string. There are several ways you can do this. The most straight-forward way is to use the **+ operator**.  
+Concatenation is the process of appending one string to the end of another string. There are several ways you can do this. The most straight-forward way is to use the **+ operator**. (Note: the + operator here is to concatenate strings together. This is different from the arithmetic + operator)  
 
 For example:  
 
