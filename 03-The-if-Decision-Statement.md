@@ -43,6 +43,7 @@ If variable option is neither case A or B, then the default will be executed.
               break;
       }
 ***
+**Ternary Conditional Operators**  
 The if statement can sometimes be shortened if only on condition is to be evaluated. We can use **?: ternary conditional operator** to write fewer codes.  
 Ternary conditional operator is to evaluate a boolean expression and returns the result of one of the expressions.  
 The **?** here means if the condition is **true or false**.  
@@ -70,6 +71,8 @@ Ternary conditional operator:
 
 In this case, the message is saved to another variable called drive. If age is greater or equal to 16, then the first expression is executed, which is "You are old enough to drive". If age condition is false that means the age is less than 16, then the second expression after : is executed.
 Use ternary conditional operator allows you to write fewer lines of codes.
+
+***
 
 **Resources**  
 https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/if-else  
