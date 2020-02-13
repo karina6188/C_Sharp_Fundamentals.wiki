@@ -5,8 +5,37 @@ The benefit of writing type-safe codes is to prevent or discourage type errors, 
 **Data Type**  
 Therefore, in C#, everything needs to be specified a **data type**, such as a string or an int.  
 Here are some most popular data types in C#:  
+* string - stores a sequence of characters, surrounded by double quotes.  
+Ex. string _sentence_ = "This is a string.";
+* char - stores a **single** character/letter, surrounded by single quotes.  
+Ex. char _letter_ = 'A';
+* int - stores **whole** numbers from -2,147,483,648 to 2,147,483,647.  
+ Ex. int _number_ = 7;
+* double - stores fractional numbers. This allows you to store 15 decimal digits.  
+ Ex. double _fractionalNumber_ = 3.14159265358;  
+* bool - a boolean data type is declared with the bool keyword and can only take the values true or false.  
+Ex. bool _testPassed_ = true;
 
+**Variable Naming Convention**  
+In the industry, there are some naming conventions people follow to name each object in C#.  
+* Variables - camelCase  
+Ex. string **firstName** = "Alex";
+* Methods - PascalCase
+
+      static void SayHi()
+      {
+          Console.WriteLine("Hello!");
+      }
+* Method arguments - camelCase
+
+      static void SayHi(string userName)
+      {
+          Console.WriteLine("Hello! " + userName);
+      }
 
 **Resources**  
 https://stackoverflow.com/questions/260626/what-is-type-safe  
 https://en.wikipedia.org/wiki/Type_safety  
+https://www.tutorialsteacher.com/csharp/csharp-data-types  
+https://www.w3schools.com/cs/cs_data_types.asp  
+https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md  
