@@ -45,7 +45,8 @@ If variable option is neither case A or B, then the default will be executed.
 ***
 The if statement can sometimes be shortened if only on condition is to be evaluated. We can use **?: ternary conditional operator** to write fewer codes.  
 Ternary conditional operator is to evaluate a boolean expression and returns the result of one of the expressions.  
-The **?** here means if the condition is **true or false**. **:** means **result expression A or B**.
+The **?** here means if the condition is **true or false**.  
+**:** means **result expression A or B**.
 
 Here is an example. Both block of codes have the same function, but they are each written with a if statement and a ternary conditional operator.
 
