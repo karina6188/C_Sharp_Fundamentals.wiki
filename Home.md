@@ -1,4 +1,4 @@
-Welcome to the C_Sharp_Fundamentals wiki!
+**Welcome to the C_Sharp_Fundamentals wiki!**
 
 This is a C# online course hosted by Bob Tabor with Microsoft Developer University.  
 This course contains 25 episodes and it teaches you all the fundamentals of C# and how to use the tools to write codes.  
