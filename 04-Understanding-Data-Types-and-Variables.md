@@ -39,19 +39,27 @@ Ex. string **firstName** = "Alex";
 ## **C# Operators**  
 There are many C# operators that are already built-in to support us when we write codes. Here are some of the most common ones you see in C#:  
 
-* Arithmetic Operators
+* **Arithmetic Operators**  
+These operators perform arithmetic operations with operands of numeric types.  
+++ (increment), -- (decrement), + (plus), - (minus), * (multiplication), / (division), % (remainder), + (addition), and - (subtraction).  
 
-* Boolean Logical Operators
+* **Boolean Logical Operators**  
+The following operators perform logical operations with bool operands.  
+! (logical negation), & (logical AND), | (logical OR), and ^ (logical exclusive OR).
+The & and | operators evaluates both operands.  
 
-* Conditional Logical Operators
+* **Conditional Logical Operators**  
+These operators evaluate the right-hand operand only if it's necessary.  
+&& (conditional logical AND) and || (conditional logical OR) operators.
 
-* Ternary Conditional Operators
+* **Ternary Conditional Operators**  
+This is covered in 03 The if Decision Statement wiki.
 
-* Equality Operators
+* **Equality Operators**  
+The == (equality) and != (inequality) operators check if their operands are equal or not.
 
-* Comparison Operators
-
-* Null-Coalescing Operators
+* **Comparison Operators**  
+The < (less than), > (greater than), <= (less than or equal), and >= (greater than or equal) comparison operators.  
 
 ***
 
@@ -84,3 +92,8 @@ https://www.tutorialsteacher.com/csharp/csharp-data-types
 https://www.w3schools.com/cs/cs_data_types.asp  
 https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md  
 https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/  
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators  
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/boolean-logical-operators  
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/equality-operators#equality-operator-  
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/comparison-operators#less-than-operator-  
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/comparison-operators#less-than-operator-  
