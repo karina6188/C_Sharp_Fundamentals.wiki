@@ -14,7 +14,7 @@ When learning how to write C#, it's not just learning how to write the language'
 ## **Architecture of .NET Framework**  
 The two major components of .NET Framework are the **Common Language Runtime** and the **.NET Framework Class Library**.
 
-* The **Common Language Runtime** (CLR) is the execution engine that _handles running application_s. It provides services like thread management, garbage collection, type-safety, exception handling, and more.  
+* The **Common Language Runtime** (CLR) is the execution engine that handles running applications. It provides services like thread management, garbage collection, type-safety, exception handling, and more.  
 * The **Class Library** provides a set of APIs and types for _common functionality_. It provides types for strings, dates, numbers, etc. The Class Library includes APIs for reading and writing files, connecting to databases, drawing, and more.
 
 ***
