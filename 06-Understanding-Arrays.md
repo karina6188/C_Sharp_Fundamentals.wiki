@@ -75,6 +75,7 @@ In coding languages, we count elements starting from number 0 instead of 1.
 
      string[] letters = new string[] {"A", "B", "C", "D", "E"}; 
 Using this array as an example. There are 5 elements/values in this array. The size of it is 5, and the length of it is 5.  
+ 
 Element | Index Number  
 &nbsp;&nbsp;&nbsp; "A" &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0  
 &nbsp;&nbsp;&nbsp; "B" &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1  
