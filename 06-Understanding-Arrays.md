@@ -49,7 +49,7 @@ The second array does not have a size specified, that means there is no limit on
 ***
 
 **Array built-in methods**  
-There are several built-in methods we can use related to arrays:  
+There are several built-in methods we can use related to arrays. Here are some of the most common ones:  
 
       int[] myArray1 = new int[7];  
       int[] myArray2 = new int[] {1, 2, 3, 4};  
@@ -70,5 +70,16 @@ array **.Length** - this gives you the length of the array.
       int[] sortArray = new int[] {1, 2, 3, 4, 5};  
 ***
 
-**Use indexes to access individual value in an array**
+**Use indexes to access individual value in an array**  
+In coding languages, we count elements starting from number 0 instead of 1.  
 
+     string[] letters = new string[] {"A", "B", "C", "D", "E"}; 
+Using this array as an example. There are 5 elements/values in this array. The size of it is 5, and the length of it is 5.  
+Element | Index Number  
+&nbsp;&nbsp;&nbsp; "A" &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0  
+&nbsp;&nbsp;&nbsp; "B" &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1  
+&nbsp;&nbsp;&nbsp; "C" &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2  
+&nbsp;&nbsp;&nbsp; "D" &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3  
+&nbsp;&nbsp;&nbsp;&nbsp;  "E" &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4  
+
+Therefore, if you want to access letter "C", which is at index position 2 of the array letters. You can write `letters[2]`.
